@@ -1,5 +1,7 @@
 on: push
 name: on push
+permissions:
+  contents: read
 jobs:
   pythonPylintGithubAction:
     name: Python Pylint Github Action
